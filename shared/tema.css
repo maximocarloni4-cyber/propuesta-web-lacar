@@ -1,0 +1,9 @@
+/* Complejo Estudiantil LACAR: colores y letras. Cambiá acá y cambia toda la web */
+:root{
+  --paper:#FFFFFF; --paper2:#E8EFFA; --field:#FFFFFF;
+  --ink:#17243F; --soft:#42506C; --muted:#596681;
+  --line:#CFDAEC; --edge:#7D8CA8;
+  --accent:#FFC629; --accent2:#F0B40F; --on:#17243F; --accent-t:#1F55B5;
+  --disp:'Bricolage Grotesque',Georgia,serif; --sans:'Bricolage Grotesque',system-ui,sans-serif;
+  --dw:800; --ds:0.98; --ds3:0.95; --ls:-.03em; --r:20px; --rb:999px;
+}
