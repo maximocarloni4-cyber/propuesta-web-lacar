@@ -31,3 +31,4 @@ Son de Unsplash (licencia gratuita, https://unsplash.com/license). Se reemplazan
 - estudio-0.webp: https://images.unsplash.com/photo-1523240795612-9a054b0db644
 - desayuno-1.webp: https://images.unsplash.com/photo-1525351484163-7529414344d8
 - pizza-1.webp: https://images.unsplash.com/photo-1565299624946-b28f40a0ae38
+- depto-1.webp: https://images.unsplash.com/photo-1493809842364-78817add7ffb
