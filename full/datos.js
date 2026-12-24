@@ -6,6 +6,19 @@ window.NEG={
  "tel": "0340015666051",
  "pre": "depto-",
  "unico": 1,
+ "mano": {
+  "act": [
+   [
+    "#qw",
+    "#qt",
+    " cada uno"
+   ],
+   [
+    ".dat .bt",
+    ".dat .g"
+   ]
+  ]
+ },
  "sumado": "guardado",
  "items": [
   {
